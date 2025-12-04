@@ -1,0 +1,10 @@
+bash
+# 1. Tạo virtual environment (khuyến nghị)
+python -m venv venv
+venv\Scripts\activate  # Windows
+
+# 2. Cài PyTorch với CUDA trước
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# 3. Cài các dependencies còn lại
+pip install -r requirements.txt
